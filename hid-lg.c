@@ -936,7 +936,7 @@ static const struct hid_device_id lg_devices[] = {
 MODULE_DEVICE_TABLE(hid, lg_devices);
 
 static struct hid_driver lg_driver = {
-	.name = "logitech",
+	.name = "logitech-new",
 	.id_table = lg_devices,
 	.report_fixup = lg_report_fixup,
 	.input_mapping = lg_input_mapping,
